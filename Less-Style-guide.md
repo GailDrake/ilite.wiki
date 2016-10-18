@@ -15,7 +15,7 @@
   - BEM makes nesting selectors unnecessary
 - never use `!important`, unless there is no other alternative. It makes your style very hard for future coders to update
   - it is useful for testing code - you can tell if your issue is selector specificity related
-  - It can occasionally be necessary when overriding plugin styles. Usually already written with ‘!important'
+  - It can occasionally be necessary when overriding plugin styles. Usually already written with `!important`
   - `!important` is the calling card of lazy CSS authors.
 
 ### CSS elements
