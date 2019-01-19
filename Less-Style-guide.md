@@ -9,6 +9,7 @@
   - this will prevent namespace conflicts with plugins.
   - should make it easier for other developers to read your code
   - specific selectors like this allow you to keep you selector depth shallow.
+- We will use camelCase in our class names so that they can be selected with a double click. `bodyName__elementName`. If it has a modifier, it should still follow traditional BEM (luckily, true modifiers are pretty rarely needed) `bodyName__elementName--modifierName`.
 - Use ID and class names that are as short as possible but as long as necessary.
    - E.g. `.nav` not `.navigation`, `.author` not `.atr`
 - You should only go 3 levels deep with your selectors. Usually, only 2 levels is necessary. This includes the wrapper class.
